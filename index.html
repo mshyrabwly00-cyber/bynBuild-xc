@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<title>ℳℴ𝓈𝒽ᵢᵣ | لوحة الأدوات</title>
+<style>
+:root{--bg:#050a12;--panel:#0b1625;--panel2:#0e2035;--blue:#16b9ff;--blue2:#1677ff;--text:#e9f5ff;--muted:#8ba5bd;--line:#17344d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#092e4b 0,transparent 38%),radial-gradient(ellipse at 90% 30%,#061d39 0,transparent 32%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.15;background-image:linear-gradient(#18aaff22 1px,transparent 1px),linear-gradient(90deg,#18aaff22 1px,transparent 1px);background-size:38px 38px;animation:move 22s linear infinite}
+@keyframes move{to{background-position:38px 38px}}button,input,select,textarea{font:inherit}button{cursor:pointer}
+.wrap{max-width:1120px;margin:auto;padding:22px;position:relative}
+header{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:20px;border:1px solid var(--line);background:#071321dd;border-radius:18px;box-shadow:0 0 35px #008cff15}
+.brand{display:flex;gap:13px;align-items:center}.logo{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),#1353db);color:#00101e;font-size:25px;font-weight:bold;box-shadow:0 0 25px #00aaff55}
+h1{font-size:clamp(20px,4vw,29px);margin:0 0 5px}.subtitle{color:var(--muted);font-size:13px}.status{border:1px solid #126b80;border-radius:30px;padding:8px 12px;color:#70e6ff;font-size:12px;white-space:nowrap}
+.hero{padding:32px 5px 20px}.hero h2{font-size:clamp(24px,5vw,38px);margin:0 0 10px}.hero h2 span{color:var(--blue)}.hero p{color:var(--muted);line-height:1.8;margin:0;max-width:700px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 20px}.toolbar input{flex:1;min-width:190px}.field{width:100%;padding:12px 13px;background:#06101c;border:1px solid #21415d;border-radius:10px;color:var(--text);outline:none}.field:focus{border-color:var(--blue);box-shadow:0 0 0 3px #16b9ff1a}
+.btn{border:1px solid #168bc3;background:linear-gradient(135deg,#087eae,#1454c8);color:white;padding:11px 15px;border-radius:10px;font-weight:bold}.btn:hover{filter:brightness(1.15)}.btn.secondary{background:#0b1c2c;border-color:#254761;color:#c9eaff}.btn.danger{background:#35131b;border-color:#853044;color:#ffc2ca}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:14px}.card{border:1px solid var(--line);border-radius:16px;padding:18px;background:linear-gradient(160deg,#0c1c2d,#08111e);min-height:175px;display:flex;flex-direction:column;gap:12px;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#168ac2;box-shadow:0 10px 30px #007bff16}.cardtop{display:flex;justify-content:space-between;align-items:center;gap:10px}.icon{width:43px;height:43px;border-radius:12px;background:#0c3150;border:1px solid #125b82;display:grid;place-items:center;font-size:22px}.tag{font-size:11px;color:#7ee6ff;border:1px solid #15516b;border-radius:30px;padding:5px 8px}.card h3{margin:0;font-size:17px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.65;flex:1;overflow-wrap:anywhere}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions button,.actions a{font-size:12px;padding:8px 10px;border-radius:8px;text-decoration:none}.empty{display:none;text-align:center;color:var(--muted);padding:30px}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:22px 0 13px}.sectionhead h2{font-size:19px;margin:0}.count{color:var(--muted);font-size:12px}
+footer{margin:26px 0 10px;color:#68849e;font-size:12px;text-align:center;line-height:1.8}
+dialog{width:min(520px,calc(100% - 24px));border:1px solid #1c6589;border-radius:18px;background:#091522;color:var(--text);padding:22px;box-shadow:0 25px 100px #000a}dialog::backdrop{background:#000b;backdrop-filter:blur(5px)}dialog h2{margin:0 0 16px}.formgrid{display:grid;gap:12px}.formgrid label{display:grid;gap:7px;color:#b8d3e8;font-size:13px}.formactions{display:flex;justify-content:flex-start;gap:9px;margin-top:16px}.note{background:#071b2b;border-right:3px solid var(--blue);padding:11px 13px;border-radius:8px;color:#9ec4df;font-size:12px;line-height:1.7;margin-top:15px}
+@media(max-width:560px){.wrap{padding:12px}.status{display:none}header{padding:15px}.hero{padding-top:25px}.card{min-height:160px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand"><div class="logo">M</div><div><h1>ℳℴ𝓈𝒽ᵢᵣ</h1><div class="subtitle">لوحة الأدوات الخاصة بك</div></div></div>
+  <div class="status">● النظام جاهز</div>
+</header>
+<section class="hero">
+  <h2>مركز <span>الأدوات الذكي</span></h2>
+  <p>اجمع روابط أدواتك وملفاتك ومشاريعك في مكان واحد. أضف أداة جديدة، ابحث بين الأدوات، وافتح روابط مشاريعك بسهولة.</p>
+</section>
+<div class="toolbar">
+  <input id="search" class="field" type="search" placeholder="ابحث عن أداة أو وصف...">
+  <button class="btn" id="addBtn">＋ إضافة أداة</button>
+</div>
+<div class="sectionhead"><h2>🛠️ أدواتي</h2><span class="count" id="count">0 أدوات</span></div>
+<div class="grid" id="grid"></div>
+<div class="empty" id="empty">لا توجد أدوات مطابقة. أضف أداة جديدة أو غيّر كلمات البحث.</div>
+<footer>ℳℴ𝓈𝒽ᵢᵣ © <span id="year"></span> — تحفظ قائمة الأدوات على هذا الجهاز داخل المتصفح.<br>تنبيه: هذه الواجهة تنظم الأدوات والروابط محليًا؛ لا ترفع ملفات إلى الإنترنت ولا تشغّل ملفات برمجية بنفسها.</footer>
+</div>
+
+<dialog id="toolDialog">
+  <form id="toolForm">
+    <h2 id="dialogTitle">إضافة أداة</h2>
+    <div class="formgrid">
+      <label>اسم الأداة<input class="field" id="toolName" required maxlength="70" placeholder="مثال: أداة فحص الروابط"></label>
+      <label>نوع الأداة<select class="field" id="toolType"><option>Termux</option><option>Python</option><option>JavaScript</option><option>بوت تيليجرام</option><option>موقع</option><option>أخرى</option></select></label>
+      <label>رابط الأداة أو المشروع (اختياري)<input class="field" id="toolUrl" type="url" placeholder="https://example.com"></label>
+      <label>وصف مختصر<textarea class="field" id="toolDesc" rows="3" maxlength="240" placeholder="ما وظيفة هذه الأداة؟"></textarea></label>
+    </div>
+    <div class="note">لا تضع كلمات مرور أو مفاتيح API سرية هنا. البيانات محفوظة في المتصفح على جهازك فقط.</div>
+    <div class="formactions"><button class="btn" type="submit">حفظ الأداة</button><button class="btn secondary" type="button" id="cancelBtn">إلغاء</button></div>
+  </form>
+</dialog>
+<script>
+const starter = [
+ {id:1,name:"مشاريع Termux",type:"Termux",url:"",desc:"أضف هنا روابط أو ملاحظات أدوات Termux الخاصة بك.",icon:"⌨️"},
+ {id:2,name:"مشاريع Python",type:"Python",url:"",desc:"نظّم مشاريع Python وأوصافها وروابط مستودعاتها.",icon:"🐍"},
+ {id:3,name:"بوتات تيليجرام",type:"بوت تيليجرام",url:"",desc:"أضف رابط البوت أو صفحة المشروع.",icon:"🤖"},
+ {id:4,name:"مشاريع الويب",type:"موقع",url:"",desc:"اجمع مواقعك ولوحات التحكم المنشورة هنا.",icon:"🌐"}
+];
+const icons={"Termux":"⌨️","Python":"🐍","JavaScript":"📜","بوت تيليجرام":"🤖","موقع":"🌐","أخرى":"🧩"};
+let toolsList;
+try{toolsList=JSON.parse(localStorage.getItem("moshirTools")||"null")}catch(e){toolsList=null}
+if(!Array.isArray(toolsList)) toolsList=starter;
+const grid=document.getElementById("grid"),search=document.getElementById("search"),dlg=document.getElementById("toolDialog"),form=document.getElementById("toolForm");
+let editingId=null;
+document.getElementById("year").textContent=new Date().getFullYear();
+function save(){localStorage.setItem("moshirTools",JSON.stringify(toolsList))}
+function safeUrl(value){try{const u=new URL(value);return ["https:","http:"].includes(u.protocol)?u.href:""}catch(e){return ""}}
+function render(){
+ const q=search.value.trim().toLowerCase(); const visible=toolsList.filter(t=>(t.name+" "+t.type+" "+t.desc).toLowerCase().includes(q));
+ grid.innerHTML=""; document.getElementById("count").textContent=visible.length+" أداة";
+ document.getElementById("empty").style.display=visible.length?"none":"block";
+ visible.forEach(t=>{
+  const card=document.createElement("article");card.className="card";
+  const top=document.createElement("div");top.className="cardtop";
+  const icon=document.createElement("div");icon.className="icon";icon.textContent=t.icon||icons[t.type]||"🧩";
+  const tag=document.createElement("span");tag.className="tag";tag.textContent=t.type||"أخرى";top.append(icon,tag);
+  const title=document.createElement("h3");title.textContent=t.name;
+  const desc=document.createElement("p");desc.textContent=t.desc||"لا يوجد وصف لهذه الأداة بعد.";
+  const actions=document.createElement("div");actions.className="actions";
+  const url=safeUrl(t.url||"");
+  if(url){const a=document.createElement("a");a.className="btn";a.href=url;a.target="_blank";a.rel="noopener noreferrer";a.textContent="فتح الرابط ↗";actions.append(a)}
+  const edit=document.createElement("button");edit.className="btn secondary";edit.textContent="تعديل";edit.onclick=()=>openEditor(t.id);
+  const del=document.createElement("button");del.className="btn danger";del.textContent="حذف";del.onclick=()=>removeTool(t.id);
+  actions.append(edit,del);card.append(top,title,desc,actions);grid.append(card);
+ });
+}
+function openEditor(id=null){
+ editingId=id;const t=toolsList.find(x=>x.id===id);
+ document.getElementById("dialogTitle").textContent=t?"تعديل الأداة":"إضافة أداة";
+ document.getElementById("toolName").value=t?.name||"";
+ document.getElementById("toolType").value=t?.type||"Termux";
+ document.getElementById("toolUrl").value=t?.url||"";
+ document.getElementById("toolDesc").value=t?.desc||"";
+ dlg.showModal();
+}
+function removeTool(id){const t=toolsList.find(x=>x.id===id);if(!t)return;if(confirm('هل تريد حذف "'+t.name+'"?')){toolsList=toolsList.filter(x=>x.id!==id);save();render()}}
+document.getElementById("addBtn").onclick=()=>openEditor();
+document.getElementById("cancelBtn").onclick=()=>dlg.close();
+search.addEventListener("input",render);
+form.addEventListener("submit",e=>{
+ e.preventDefault();
+ const name=document.getElementById("toolName").value.trim();if(!name)return;
+ const type=document.getElementById("toolType").value;
+ const rawUrl=document.getElementById("toolUrl").value.trim();
+ if(rawUrl&&!safeUrl(rawUrl)){alert("أدخل رابطًا صحيحًا يبدأ بـ https:// أو http://");return}
+ const item={id:editingId||Date.now(),name,type,url:rawUrl,desc:document.getElementById("toolDesc").value.trim(),icon:icons[type]||"🧩"};
+ if(editingId){toolsList=toolsList.map(x=>x.id===editingId?item:x)}else{toolsList.unshift(item)}
+ save();render();dlg.close();
+});
+render();
+</script>
+</body>
+</html>
